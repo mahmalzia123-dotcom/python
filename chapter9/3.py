@@ -1,0 +1,11 @@
+'''f=open("pinkfile.txt")
+lines=f.readlines()
+print(lines,type(lines))
+f.close()'''
+#readline
+f=open("pinkfile.txt")
+line2=f.readline()
+print(line2,type(line2))
+line3=f.readline()
+print(line3,type(line3))
+f.close()
